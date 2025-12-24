@@ -1,0 +1,15 @@
+.hum{
+    color: #5e3bee !important;
+  border-color: #5e3bee !important;    
+}
+.end{
+    display: flex !important;
+    justify-content: center !important;
+    gap: 20px !important;
+}
+span{
+color: #5e3bee !important;
+}
+.color{
+background-color: #5e3bee !important;
+}
