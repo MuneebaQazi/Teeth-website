@@ -13,3 +13,420 @@ color: #5e3bee !important;
 .color{
 background-color: #5e3bee !important;
 }
+.oko{
+  display: flex !important;
+}
+
+
+.card-container {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+}
+.parent {
+  display: flex;
+  gap: 20px;   /* beech ka gap */
+}
+.card-parent{
+  display: flex;
+  gap: 20px;        /* cards ke beech gap */
+}
+
+.card{
+  width: 30%;
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+.heading{
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 50px;
+}
+.card-container{
+  display: flex;          /* teeno card side by side */
+  gap: 20px;              /* cards ke beech gap */
+  padding: 20px;          /* side (left right) se gap */
+}
+.custom-btn{
+  background-color: white;
+  color: black;
+  padding: 12px 25px;
+  border: none;
+  border-bottom: 3px solid #7a3cff; /* purple line */
+  cursor: pointer;
+  font-size: 16px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.custom-btn{
+  font-weight: bold;
+}
+
+.custom-btn img{
+  width: 18px;
+  height: 18px;
+}
+.testimonials{
+  padding: 80px 60px;
+  background: #f5fbfb;
+  font-family: sans-serif;
+}
+
+.small-title{
+  font-size: 14px;
+  color: #1a1a1a;
+  margin-bottom: 10px;
+}
+
+.main-title{
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 50px;
+  color: #1f2937;
+}
+
+.cards{
+  display: flex;
+  gap: 30px;
+}
+
+.card{
+  background: #f5fbfb;
+  border: 1.5px solid #2a9d8f;
+  border-radius: 12px;
+  padding: 30px;
+  width: 100%;
+}
+
+.stars{
+  color: #2a9d8f;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.text{
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  color: #1f2937;
+}
+
+.profile{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.profile img{
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+}
+
+.profile h4{
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.profile span{
+  font-size: 14px;
+  color: #374151;
+}
+
+.stars img{
+  width: 60px;      /* size yahan se control hoga */
+  height: 20px;
+}
+
+@media (max-width: 900px){
+  .cards{
+    flex-direction: column;
+  }
+}
+
+
+@media (max-width: 768px){
+  .card-container{
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .card-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+
+
+.testimonials {
+  padding: 40px 20px;
+  background-color: #f5fbfc;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap; /* important for responsive stacking */
+}
+
+.card {
+  flex: 1 1 300px; /* grow, shrink, base width */
+  border: 1px solid #2c7f7f;
+  border-radius: 8px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.card .stars img {
+  width: 100px; /* chhota star image */
+  height: auto;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.profile img {
+  width: 40px; /* small avatar */
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+/* Media Queries for smaller screens */
+@media (max-width: 900px) {
+  .cards {
+    justify-content: center;
+  }
+  .card {
+    flex: 1 1 45%; /* do cards side by side */
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .card {
+    flex: 1 1 100%; /* stack vertically */
+  }
+  .stars img {
+    width: 80px; /* smaller stars on mobile */
+  }
+}
+
+
+
+
+
+
+
+
+.form-container {
+      max-width: 700px;
+      margin: auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    p {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #555;
+    }
+
+    .form-table {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 15px 10px;
+    }
+
+    .form-table td {
+      width: 50%;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      box-sizing: border-box;
+      font-size: 16px;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+
+    .checkbox-container {
+      display: flex;
+      align-items: center;
+      margin: 15px 0;
+    }
+
+    .checkbox-container input {
+      margin-right: 10px;
+    }
+
+    .submit-btn {
+      display: block;
+      width: 50%;
+      margin: 20px auto 0;
+      padding: 12px;
+      background-color: #5e3bee;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 18px;
+      cursor: pointer;
+    }
+
+    .submit-btn:hover {
+      background-color: #5e3bee;
+      color: #0c0b0d;
+    }
+
+    @media (max-width: 600px) {
+      .form-table td {
+        display: block;
+        width: 100%;
+      }
+
+      .submit-btn {
+        width: 100%;
+      }
+    }
+
+
+
+
+
+
+    /* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Upper Gap */
+.top-gap {
+  height: 50px; /* Upper gap height */
+}
+
+/* Navbar Styles */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  padding: 10px 20px;
+  color: black;
+  flex-wrap: wrap;
+}
+
+.nav-left .logo {
+  height: 40px;
+}
+
+.nav-center {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.nav-center a {
+  color: black;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-right .icon {
+  height: 30px;
+}
+
+/* Info Div */
+.info-div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f2f2f2;
+  padding: 15px 20px;
+  flex-wrap: wrap;
+}
+
+.info-text {
+  font-size: 16px;
+  color: black;
+  max-width: 70%;
+}
+
+.info-links a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+  .nav-center {
+    gap: 15px;
+  }
+
+  .info-text {
+    max-width: 60%;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar, .info-div {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-center {
+    flex-wrap: wrap;
+    margin: 10px 0;
+  }
+
+  .info-links {
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-center a {
+    font-size: 14px;
+    margin: 5px 0;
+  }
+
+  .info-text {
+    font-size: 14px;
+    max-width: 100%;
+  }
+
+  .info-links a {
+    margin-left: 10px;
+    font-size: 14px;
+  }
+}
